@@ -1365,6 +1365,12 @@
         "android_hardware_oplus",
         "android_kernel_oneplus_sm7250"
     ],
+    "elish": [
+        "android_device_xiaomi_elish",
+        "android_device_xiaomi_sm8250-common",
+        "android_hardware_xiaomi",
+        "android_kernel_xiaomi_sm8250"
+    ],
     "ellis": [
         "android_device_mediatek_sepolicy_vndr",
         "android_device_motorola_ellis",
@@ -1378,6 +1384,12 @@
         "android_device_oneplus_sdm845-common",
         "android_hardware_oneplus",
         "android_kernel_oneplus_sdm845"
+    ],
+    "enuma": [
+        "android_device_xiaomi_enuma",
+        "android_device_xiaomi_sm8250-common",
+        "android_hardware_xiaomi",
+        "android_kernel_xiaomi_sm8250"
     ],
     "eqs": [
         "android_device_motorola_eqs",
