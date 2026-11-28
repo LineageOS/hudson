@@ -145,6 +145,8 @@
   {  "model": "DRG", "oem": "Nokia", "name": "6.1 Plus" },
   {  "model": "earth", "oem": "Xiaomi", "name": "Redmi 12C / Redmi 12C NFC / POCO C55" },
   {  "model": "ebba", "oem": "OnePlus", "name": "Nord CE 5G" },
+  {  "model": "elish", "oem": "Xiaomi", "name": "Pad 5 Pro" },
+  {  "model": "enuma", "oem": "Xiaomi", "name": "Pad 5 Pro 5G" },
   {  "model": "ellis", "oem": "Motorola", "name": "moto g pure" },
   {  "model": "enchilada", "oem": "OnePlus", "name": "6" },
   {  "model": "erhai", "oem": "OnePlus", "name": "Pad 2 Pro / Pad 3" },
