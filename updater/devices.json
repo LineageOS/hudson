@@ -511,6 +511,7 @@
   {  "model": "river", "oem": "Motorola", "name": "moto g7" },
   {  "model": "RMX1801", "oem": "Realme", "name": "2 Pro" },
   {  "model": "RMX1851", "oem": "Realme", "name": "3 Pro" },
+  {  "model": "roadstr", "oem": "Motorola", "name": "edge 70 / moto X70 Air" },
   {  "model": "rosemary", "oem": "Xiaomi", "name": "Redmi Note 10S / Redmi Note 10S NFC / Redmi Note 10S Latin America / POCO M5s" },
   {  "model": "roth", "oem": "Nvidia", "name": "Shield Portable" },
   {  "model": "RP6", "oem": "Retroid Pocket", "name": "6" },
