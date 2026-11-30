@@ -4532,6 +4532,14 @@
         "android_hardware_motorola",
         "android_kernel_motorola_sdm632"
     ],
+    "roadstr": [
+        "android_device_motorola_roadstr",
+        "android_device_motorola_sm8750-common",
+        "android_hardware_motorola",
+        "android_kernel_motorola_sm8750",
+        "android_kernel_motorola_sm8750-devicetrees",
+        "android_kernel_motorola_sm8750-modules"
+    ],
     "rosemary": [
         "android_device_mediatek_sepolicy_vndr",
         "android_device_xiaomi_rosemary",
