@@ -522,6 +522,7 @@
   {  "model": "roth", "oem": "Nvidia", "name": "Shield Portable" },
   {  "model": "RP6", "oem": "Retroid Pocket", "name": "6" },
   {  "model": "RPDuo", "oem": "Retroid Pocket", "name": "Duo" },
+  {  "model": "RPDuoLitePlus", "oem": "Retroid Pocket", "name": "Duo Lite Plus" },
   {  "model": "RPN", "oem": "Retroid Pocket", "name": "Nova" },
   {  "model": "rs988", "oem": "LG", "name": "G5 (US)" },
   {  "model": "rtwo", "oem": "Motorola", "name": "edge 40 pro / moto X40 / edge+ (2023)" },
