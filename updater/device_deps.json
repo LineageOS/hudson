@@ -113,6 +113,9 @@
         "android_kernel_ayn_cq8725s-devicetrees",
         "android_kernel_ayn_cq8725s-modules"
     ],
+    "RPDuoLitePlus": [
+        "android_device_retroidpocket_RPDuoLitePlus"
+    ],
     "RPN": [
         "android_device_ayn_qcs8550-common",
         "android_device_retroidpocket_RPN",
