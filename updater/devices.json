@@ -500,6 +500,8 @@
   {  "model": "radxa02", "oem": "Radxa", "name": "Zero 2 (S905D3, eMMC Only) ) [Android TV]" },
   {  "model": "radxa0_tab", "oem": "Radxa", "name": "Zero (S905Y2, eMMC Only) [Tablet]" },
   {  "model": "radxa02_tab", "oem": "Radxa", "name": "Zero 2 (S905D3, eMMC Only) [Tablet]" },
+  {  "model": "radxa02pro", "oem": "Radxa", "name": "Zero 2 Pro (A311D, eMMC Only) ) [Android TV]" },
+  {  "model": "radxa02pro_tab", "oem": "Radxa", "name": "Zero 2 Pro (A311D, eMMC Only) [Tablet]" },
   {  "model": "rango", "oem": "Google", "name": "Pixel 10 Pro Fold" },
   {  "model": "raspite", "oem": "Amazon", "name": "Fire HD 8 / HD 8 Plus (12th Gen)" },
   {  "model": "raven", "oem": "Google", "name": "Pixel 6 Pro" },
