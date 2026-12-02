@@ -16,6 +16,24 @@
       "message": "Relies on:\n* `topic:odroidc4-5.15-bringup`\n* `topic:aml-uboot-v2015-14-tag`\n\nVery close, though after today.\n\nCurrently passing charter and g2g (w/ L1):\n* dopinder\n* wade\n* sabrina\n* nicepool\n\nNeeds L1 checked but passes charter (Netflix doesn\u0027t work anymore even on 22.2, so harder to test, fine to ship either way tbh, nothing crashes):\n* deadpool\n\nNeeds sleep/wake checked with new u-boot changes:\n* radxa0\n* radxa02\n* m5\n\nNeeds full re-check:\n* odroidc4",
       "revId": "d8d8aee4a251acd4e24bf73c55fbb1f281faa583",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "994c6a4a_669e8b4c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-02T16:32:40Z",
+      "side": 1,
+      "message": "UPDATE 12/02:\n\nCurrently passing charter and g2g (w/ L1):\n- dopinder\n- wade\n- sabrina\n- nicepool\n\nCurrently passing charter and g2g (w/ L3):\n- radxa0\n- radxa02\n- radxa02pro (net new!)\n\nCurrently passing charter and g2g (w/ L1) but have open changes:\n- deadpool\n * (Relies On: topic:deadpool-L1 + topic: aml-a12-fw-L1)\n\nNeeds full re-check:\n- odroidc4 - topic:odroidc4-5.15-bringup",
+      "parentUuid": "6d356334_1f78dce8",
+      "revId": "d8d8aee4a251acd4e24bf73c55fbb1f281faa583",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
