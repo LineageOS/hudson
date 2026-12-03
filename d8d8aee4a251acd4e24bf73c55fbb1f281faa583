@@ -52,6 +52,24 @@
       "parentUuid": "994c6a4a_669e8b4c",
       "revId": "d8d8aee4a251acd4e24bf73c55fbb1f281faa583",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b887d63e_6e813726",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-03T06:51:52Z",
+      "side": 1,
+      "message": "UPDATE 12/02:\n\nCurrently passing charter and g2g (w/ L1):\n- dopinder\n- wade\n- sabrina\n- nicepool\n- deadpool\n\nCurrently passing charter and g2g (w/ L3):\n- radxa0\n- radxa02\n- radxa02pro (net new!)\n\nVerified by XDA\u0027er\n- odroidc4",
+      "parentUuid": "0c4b55c5_6907079e",
+      "revId": "d8d8aee4a251acd4e24bf73c55fbb1f281faa583",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
