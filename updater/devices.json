@@ -541,6 +541,7 @@
   {  "model": "shieldtablet", "oem": "Nvidia", "name": "Shield Tablet" },
   {  "model": "sif", "oem": "Nvidia", "name": "NVIDIA Shield TV (2019) [Android TV]" },
   {  "model": "sirius", "oem": "Sony", "name": "Xperia Z2" },
+  {  "model": "SNA", "oem": "onn.", "name": "4K Pro Streaming Device" },
   {  "model": "socrates", "oem": "Xiaomi", "name": "Redmi K60 Pro" },
   {  "model": "Spacewar", "oem": "Nothing", "name": "Phone (1)" },
   {  "model": "spyder", "oem": "Motorola", "name": "DROID RAZR" },
