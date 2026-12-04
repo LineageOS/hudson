@@ -125,6 +125,22 @@
         "android_kernel_ayn_qcs8550-devicetrees",
         "android_kernel_ayn_qcs8550-modules"
     ],
+    "SNA": [
+        "android_device_amlogic_common",
+        "android_device_amlogic_ne-common",
+        "android_device_amlogic_sepolicy",
+        "android_device_onn_SNA",
+        "android_hardware_amlogic_tools_dtbtool",
+        "android_hardware_amlogic_tools_imagepacker",
+        "android_hardware_amlogic_tools_respacker",
+        "android_hardware_realtek",
+        "android_kernel_amlogic_common_drivers",
+        "android_kernel_amlogic_gpu-modules",
+        "android_kernel_amlogic_kernel-5.15",
+        "android_kernel_amlogic_media-modules",
+        "android_kernel_amlogic_realtek-drivers_8852bs",
+        "android_kernel_onn_SNA-build"
+    ],
     "Spacewar": [
         "android_device_nothing_Spacewar",
         "android_hardware_nothing",
