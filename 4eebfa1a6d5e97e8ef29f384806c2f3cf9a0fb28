@@ -16,6 +16,23 @@
       "message": "paganic husdon",
       "revId": "4eebfa1a6d5e97e8ef29f384806c2f3cf9a0fb28",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1985af57_7fc47e4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-06T13:25:35Z",
+      "side": 1,
+      "message": "Holding for COS17 update.",
+      "revId": "4eebfa1a6d5e97e8ef29f384806c2f3cf9a0fb28",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
