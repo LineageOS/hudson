@@ -1941,6 +1941,11 @@
         "android_hardware_xiaomi",
         "android_kernel_xiaomi_gauguin"
     ],
+    "gem": [
+        "android_device_essential_gem",
+        "android_hardware_sony_timekeep",
+        "android_kernel_essential_sm7150"
+    ],
     "gemini": [
         "android_device_xiaomi_gemini",
         "android_device_xiaomi_msm8996-common",
