@@ -688,7 +688,6 @@
         "android_device_amlogic_gx-common",
         "android_device_amlogic_sepolicy",
         "android_device_google_beast",
-        "android_hardware_amlogic_kernel-modules_rtl8822bs",
         "android_hardware_amlogic_tools_dtbtool",
         "android_hardware_amlogic_tools_imagepacker",
         "android_hardware_amlogic_tools_respacker",
@@ -696,7 +695,9 @@
         "android_kernel_amlogic_common_drivers",
         "android_kernel_amlogic_gpu-modules",
         "android_kernel_amlogic_kernel-5.15",
-        "android_kernel_amlogic_media-modules"
+        "android_kernel_amlogic_media-modules",
+        "android_kernel_amlogic_realtek-drivers_8822bs",
+        "android_kernel_google_beast-build"
     ],
     "beckham": [
         "android_device_motorola_beckham",
