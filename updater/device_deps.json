@@ -3828,7 +3828,13 @@
         "android_kernel_ayn_cq8725s-modules"
     ],
     "odin3portal": [
-        "android_device_ayn_odin3portal"
+        "android_device_ayn_cq8725s-common",
+        "android_device_ayn_odin3portal",
+        "android_hardware_ayn",
+        "android_kernel_ayn_common-modules",
+        "android_kernel_ayn_cq8725s",
+        "android_kernel_ayn_cq8725s-devicetrees",
+        "android_kernel_ayn_cq8725s-modules"
     ],
     "odin_m0": [
         "android_device_ayn_odin_m0",
