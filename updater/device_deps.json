@@ -2864,6 +2864,14 @@
         "android_kernel_amlogic_kernel-5.15",
         "android_kernel_amlogic_media-modules"
     ],
+    "kyurem": [
+        "android_device_brax_kyurem",
+        "android_device_mediatek_sepolicy_vndr",
+        "android_hardware_mediatek",
+        "android_hardware_samsung_slsi_nfc",
+        "android_kernel_brax_mt6835",
+        "android_kernel_brax_mt6835-modules"
+    ],
     "l01k": [
         "android_device_lge_joan-common",
         "android_device_lge_l01k",
