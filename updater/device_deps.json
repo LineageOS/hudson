@@ -4665,6 +4665,12 @@
         "android_hardware_mediatek",
         "android_kernel_amazon_mt8169"
     ],
+    "rav": [
+        "android_device_motorola_rav",
+        "android_device_motorola_sm6125-common",
+        "android_hardware_motorola",
+        "android_kernel_motorola_sm6125"
+    ],
     "raven": [
         "android_device_google_gs101",
         "android_device_google_raven",
