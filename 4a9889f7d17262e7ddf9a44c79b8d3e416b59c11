@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c044704_aaf97cb4",
+        "filename": "updater/devices.json",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-12T13:09:06Z",
+      "side": 1,
+      "message": "Following line #167 it should be \"Mi 3w / 4\"",
+      "range": {
+        "startLine": 77,
+        "startChar": 50,
+        "endLine": 77,
+        "endChar": 62
+      },
+      "revId": "4a9889f7d17262e7ddf9a44c79b8d3e416b59c11",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
