@@ -33,6 +33,23 @@
       "message": "GTG for nabu",
       "revId": "9dec1cce847ca765370ecf1b17b1b08678650728",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b6c931e_af4cf545",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-12T11:25:06Z",
+      "side": 1,
+      "message": "(ok for nabu, raphael, vayu)",
+      "revId": "9dec1cce847ca765370ecf1b17b1b08678650728",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
