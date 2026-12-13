@@ -150,6 +150,13 @@
         "android_device_nubia_TP1803",
         "android_kernel_nubia_sm8150"
     ],
+    "Tetris": [
+        "android_device_mediatek_sepolicy_vndr",
+        "android_device_nothing_Tetris",
+        "android_hardware_mediatek",
+        "android_kernel_nothing_mt6878-device-modules",
+        "android_kernel_nothing_mt6878-modules"
+    ],
     "X00P": [
         "android_device_asus_X00P",
         "android_device_asus_msm8937-common",
@@ -3489,6 +3496,9 @@
         "android_hardware_motorola",
         "android_kernel_motorola_msm8953",
         "android_system_qcom"
+    ],
+    "mt6878-device-modules": [
+        "android_kernel_nothing_mt6878-device-modules"
     ],
     "munch": [
         "android_device_xiaomi_munch",
