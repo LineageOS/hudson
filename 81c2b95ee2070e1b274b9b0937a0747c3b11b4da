@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08fc21e1_55c0ff29",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-13T21:21:25Z",
+      "side": 1,
+      "message": "This is wrong, this isn\u0027t LC_ALL\u003dC sorted. https://review.lineageos.org/c/LineageOS/hudson/+/519972",
+      "revId": "81c2b95ee2070e1b274b9b0937a0747c3b11b4da",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
