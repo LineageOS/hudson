@@ -126,9 +126,10 @@ luigi userdebug lineage-24.0 W
 lynx userdebug lineage-24.0 W
 lyriq userdebug lineage-24.0 W
 m5 userdebug lineage-24.0 W
-m52xq userdebug lineage-24.0 W
 m5_tab userdebug lineage-24.0 W
+m52xq userdebug lineage-24.0 W
 marble userdebug lineage-24.0 W
+mars userdebug lineage-24.0 W
 martini userdebug lineage-24.0 W
 mayfly userdebug lineage-24.0 W
 merlinx userdebug lineage-24.0 W
@@ -137,7 +138,6 @@ milanf userdebug lineage-24.0 W
 mondrian userdebug lineage-24.0 W
 mustang userdebug lineage-24.0 W
 nabu userdebug lineage-24.0 W
-mars userdebug lineage-24.0 W
 nicepool userdebug lineage-24.0 W
 nicepool_rtk userdebug lineage-24.0 W
 nicole userdebug lineage-24.0 W
@@ -161,7 +161,6 @@ oscarru userdebug lineage-24.0 W
 otter userdebug lineage-24.0 W
 P26 userdebug lineage-24.0 W
 panther userdebug lineage-24.0 W
-peridot userdebug lineage-24.0 W
 pdx203 userdebug lineage-24.0 W
 pdx206 userdebug lineage-24.0 W
 pdx214 userdebug lineage-24.0 W
@@ -175,6 +174,7 @@ pdx237 userdebug lineage-24.0 W
 pdx245 userdebug lineage-24.0 W
 pdx257 userdebug lineage-24.0 W
 pdx268 userdebug lineage-24.0 W
+peridot userdebug lineage-24.0 W
 piloti userdebug lineage-24.0 W
 pioneer userdebug lineage-24.0 W
 pista userdebug lineage-24.0 W
@@ -188,8 +188,8 @@ r0s userdebug lineage-24.0 W
 r8q userdebug lineage-24.0 W
 r8s userdebug lineage-24.0 W
 radxa0 userdebug lineage-24.0 W
-radxa02 userdebug lineage-24.0 W
 radxa0_tab userdebug lineage-24.0 W
+radxa02 userdebug lineage-24.0 W
 radxa02_tab userdebug lineage-24.0 W
 radxa02pro userdebug lineage-24.0 W
 radxa02pro_tab userdebug lineage-24.0 W
