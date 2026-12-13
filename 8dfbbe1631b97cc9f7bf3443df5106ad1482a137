@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a9cffca_69318d16",
+        "filename": "lineage-build-targets",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-13T17:21:27Z",
+      "side": 1,
+      "message": "ALPHABETICAL ORDER!!",
+      "revId": "8dfbbe1631b97cc9f7bf3443df5106ad1482a137",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
