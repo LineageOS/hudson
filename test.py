@@ -38,6 +38,47 @@ class HudsonTestCase(unittest.TestCase):
         if models_missing:
             self.fail(f"Missing models in devices.json: {', '.join(models_missing)}")
 
+    def _assert_sorted(self, entries, source):
+        self.assertEqual(
+            entries,
+            sorted(entries, key=str.upper),
+            f"{source} is not sorted with 'LC_ALL=C sort --ignore-case'",
+        )
+
+    def _target_sections(self, path):
+        sections = []
+        section = []
+
+        with open(path, "r") as f:
+            for line in f:
+                line = line.strip()
+
+                if not line:
+                    continue
+
+                if line.startswith("#"):
+                    if section:
+                        sections.append(section)
+                        section = []
+                    continue
+
+                section.append(line)
+
+        if section:
+            sections.append(section)
+
+        return sections
+
+    def test_build_targets_sorted(self):
+        for section in self._target_sections("lineage-build-targets"):
+            self._assert_sorted(section, "lineage-build-targets")
+
+    def test_devices_json_sorted(self):
+        with open("updater/devices.json", "r") as f:
+            models = [device["model"] for device in json.load(f)]
+
+        self._assert_sorted(models, "updater/devices.json")
+
     def test_json(self):
         for file in glob.glob("updater/*.json"):
             with open(file, "r") as f:
