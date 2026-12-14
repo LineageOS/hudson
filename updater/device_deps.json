@@ -3497,9 +3497,6 @@
         "android_kernel_motorola_msm8953",
         "android_system_qcom"
     ],
-    "mt6878-device-modules": [
-        "android_kernel_nothing_mt6878-device-modules"
-    ],
     "munch": [
         "android_device_xiaomi_munch",
         "android_device_xiaomi_sm8250-common",
