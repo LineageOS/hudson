@@ -3919,6 +3919,14 @@
         "android_device_oppo_common",
         "android_kernel_oneplus_msm8996"
     ],
+    "onix": [
+        "android_device_amazon_mt8168-common",
+        "android_device_amazon_onix",
+        "android_device_mediatek_sepolicy_vndr",
+        "android_hardware_amazon",
+        "android_hardware_mediatek",
+        "android_kernel_amazon_mt8168"
+    ],
     "oppen": [
         "android_device_amlogic_common",
         "android_device_amlogic_ne-common",
@@ -4334,6 +4342,14 @@
         "android_kernel_samsung_sm8550",
         "android_kernel_samsung_sm8550-devicetrees",
         "android_kernel_samsung_sm8550-modules"
+    ],
+    "quartz": [
+        "android_device_amazon_mt8168-common",
+        "android_device_amazon_quartz",
+        "android_device_mediatek_sepolicy_vndr",
+        "android_hardware_amazon",
+        "android_hardware_mediatek",
+        "android_kernel_amazon_mt8168"
     ],
     "quill": [
         "android_bootable_cboot_common",
