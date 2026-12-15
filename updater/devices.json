@@ -439,6 +439,7 @@
   {  "model": "onclite", "oem": "Xiaomi", "name": "Redmi 7 / Y3" },
   {  "model": "oneplus2", "oem": "OnePlus", "name": "2" },
   {  "model": "oneplus3", "oem": "OnePlus", "name": "3 / 3T" },
+  {  "model": "onix", "oem": "Amazon", "name": "Fire HD 8 / HD 8 Plus (2020)" },
   {  "model": "onyx", "oem": "OnePlus", "name": "X" },
   {  "model": "oppen", "oem": "DroidLogic", "name": "Developer Kit (S905Y4)" },
   {  "model": "oriole", "oem": "Google", "name": "Pixel 6" },
