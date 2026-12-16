@@ -114,7 +114,13 @@
         "android_kernel_ayn_cq8725s-modules"
     ],
     "RPDuoLitePlus": [
-        "android_device_retroidpocket_RPDuoLitePlus"
+        "android_device_retroidpocket_RPDuoLitePlus",
+        "android_device_retroidpocket_cq7790s-common",
+        "android_hardware_ayn",
+        "android_kernel_ayn_common-modules",
+        "android_kernel_ayn_cq8725s",
+        "android_kernel_ayn_cq8725s-devicetrees",
+        "android_kernel_ayn_cq8725s-modules"
     ],
     "RPN": [
         "android_device_ayn_qcs8550-common",
@@ -3093,6 +3099,25 @@
         "android_device_motorola_lyriq-kernels",
         "android_hardware_mediatek",
         "android_hardware_motorola"
+    ],
+    "m12": [
+        "android_device_samsung_a21s-common",
+        "android_device_samsung_m12",
+        "android_device_samsung_slsi_sepolicy",
+        "android_hardware_samsung",
+        "android_hardware_samsung_slsi-linaro_camera",
+        "android_hardware_samsung_slsi-linaro_codec2",
+        "android_hardware_samsung_slsi-linaro_config",
+        "android_hardware_samsung_slsi-linaro_exynos",
+        "android_hardware_samsung_slsi-linaro_exynos5",
+        "android_hardware_samsung_slsi-linaro_graphics",
+        "android_hardware_samsung_slsi-linaro_interfaces",
+        "android_hardware_samsung_slsi-linaro_openmax",
+        "android_hardware_samsung_slsi_libbt",
+        "android_hardware_samsung_slsi_nfc",
+        "android_hardware_samsung_slsi_scsc_wifibt_wifi_hal",
+        "android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib",
+        "android_kernel_samsung_exynos850"
     ],
     "m20lte": [
         "android_device_samsung_m20lte",
