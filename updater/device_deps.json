@@ -5712,6 +5712,11 @@
         "android_hardware_samsung_slsi_nfc",
         "android_kernel_samsung_universal9830"
     ],
+    "yellowstone": [
+        "LineageOS/android_hardware_nvidia_libstagefrighthw",
+        "LineageOS/android_kernel_google_yellowstone",
+        "android_device_google_yellowstone"
+    ],
     "z2_plus": [
         "android_device_zuk_msm8996-common",
         "android_device_zuk_z2_plus",
