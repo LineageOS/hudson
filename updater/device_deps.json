@@ -1604,6 +1604,11 @@
         "android_hardware_sony_timekeep",
         "android_kernel_oppo_msm8974"
     ],
+    "findx": [
+        "android_device_oppo_findx",
+        "android_hardware_oplus",
+        "android_kernel_oppo_sdm845"
+    ],
     "flame": [
         "android_device_google_coral",
         "android_device_google_flame",
