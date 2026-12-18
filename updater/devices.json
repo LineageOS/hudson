@@ -172,6 +172,7 @@
   {  "model": "figo", "oem": "Huawei", "name": "P Smart" },
   {  "model": "find7", "oem": "OPPO", "name": "Find 7a" },
   {  "model": "find7s", "oem": "OPPO", "name": "Find 7s" },
+  {  "model": "findx", "oem": "OPPO", "name": "Find X" },
   {  "model": "flame", "oem": "Google", "name": "Pixel 4" },
   {  "model": "flashlmdd", "oem": "LG", "name": "V50 ThinQ" },
   {  "model": "flo", "oem": "Google", "name": "Nexus 7 2013 (Wi-Fi)" },
