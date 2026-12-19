@@ -3124,6 +3124,16 @@
         "android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib",
         "android_kernel_samsung_exynos850"
     ],
+    "m1882": [
+        "android_device_meizu_m1882",
+        "android_device_meizu_sdm845-common",
+        "android_kernel_meizu_sdm845"
+    ],
+    "m1892": [
+        "android_device_meizu_m1892",
+        "android_device_meizu_sdm845-common",
+        "android_kernel_meizu_sdm845"
+    ],
     "m20lte": [
         "android_device_samsung_m20lte",
         "android_device_samsung_slsi_sepolicy",
