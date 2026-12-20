@@ -352,6 +352,7 @@
   {  "model": "lux", "oem": "Motorola", "name": "moto x play" },
   {  "model": "lynx", "oem": "Google", "name": "Pixel 7a" },
   {  "model": "lyriq", "oem": "Motorola", "name": "edge 40" },
+  {  "model": "m12", "oem": "Samsung", "name": "Galaxy M12" },
   {  "model": "m20lte", "oem": "Samsung", "name": "Galaxy M20" },
   {  "model": "m216", "oem": "LG", "name": "K10" },
   {  "model": "m5", "oem": "Banana Pi", "name": "M5 (S905X3, eMMC Only) [Android TV]" },
