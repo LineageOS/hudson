@@ -352,6 +352,7 @@
   {  "model": "lux", "oem": "Motorola", "name": "moto x play" },
   {  "model": "lynx", "oem": "Google", "name": "Pixel 7a" },
   {  "model": "lyriq", "oem": "Motorola", "name": "edge 40" },
+  {  "model": "m12", "oem": "Samsung", "name": "Galaxy M12" },
   {  "model": "m1882", "oem": "Meizu", "name": "16th" },
   {  "model": "m1892", "oem": "Meizu", "name": "16th Plus" },
   {  "model": "m20lte", "oem": "Samsung", "name": "Galaxy M20" },
