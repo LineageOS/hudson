@@ -95,6 +95,9 @@
         "android_hardware_mediatek",
         "android_kernel_xelex_mt6789"
     ],
+    "RGDDS": [
+        "android_device_anbernic_RGDDS"
+    ],
     "RP6": [
         "android_device_ayn_qcs8550-common",
         "android_device_retroidpocket_RP6",
@@ -2514,6 +2517,14 @@
         "android_hardware_oplus",
         "android_kernel_oneplus_sm8250"
     ],
+    "ishtar": [
+        "android_device_xiaomi_ishtar",
+        "android_device_xiaomi_sm8550-common",
+        "android_hardware_xiaomi",
+        "android_kernel_xiaomi_sm8550",
+        "android_kernel_xiaomi_sm8550-devicetrees",
+        "android_kernel_xiaomi_sm8550-modules"
+    ],
     "j7elte": [
         "android_device_samsung_j7elte",
         "android_device_samsung_universal7580-common",
@@ -4905,6 +4916,26 @@
         "android_device_xiaomi_scorpio",
         "android_hardware_xiaomi",
         "android_kernel_xiaomi_msm8996"
+    ],
+    "senna": [
+        "android_device_oneplus_sm8450-common",
+        "android_device_realme_senna",
+        "android_hardware_oplus",
+        "android_hardware_pixelworks_interfaces",
+        "android_kernel_oneplus_sm8450",
+        "android_kernel_oneplus_sm8450-devicetrees",
+        "android_kernel_oneplus_sm8450-modules",
+        "android_kernel_oneplus_sm8450-modules-oplus"
+    ],
+    "senna-jr": [
+        "android_device_oneplus_sm8450-common",
+        "android_device_realme_senna-jr",
+        "android_hardware_oplus",
+        "android_hardware_pixelworks_interfaces",
+        "android_kernel_oneplus_sm8450",
+        "android_kernel_oneplus_sm8450-devicetrees",
+        "android_kernel_oneplus_sm8450-modules",
+        "android_kernel_oneplus_sm8450-modules-oplus"
     ],
     "serrano3gxx": [
         "android_device_samsung_msm8930-common",
