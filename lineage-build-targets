@@ -51,10 +51,14 @@ cmi userdebug lineage-24.0 W
 comet userdebug lineage-24.0 W
 coral userdebug lineage-24.0 W
 cupid userdebug lineage-24.0 W
+<<<<<<< PATCH SET (3852989efd682173d410e079ee1457112ee1fc3b hudson: Add Moto G51 5G)
+cypfq userdebug lineage-24.0 W
+=======
 d1 userdebug lineage-24.0 W
 d1x userdebug lineage-24.0 W
 d2s userdebug lineage-24.0 W
 d2x userdebug lineage-24.0 W
+>>>>>>> BASE      (5befe444e4e7d5fdde0ba9b539c0ac09c97ec3f0 maximum effort, champ)
 deadpool userdebug lineage-24.0 W
 denver userdebug lineage-24.0 W
 devon userdebug lineage-24.0 W
