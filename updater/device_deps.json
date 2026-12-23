@@ -2854,12 +2854,13 @@
         "android_hardware_amlogic_tools_dtbtool",
         "android_hardware_amlogic_tools_imagepacker",
         "android_hardware_amlogic_tools_respacker",
+        "android_hardware_realtek",
         "android_kernel_amlogic_common_drivers",
-        "android_kernel_amlogic_dhd-driver",
         "android_kernel_amlogic_gpu-modules",
         "android_kernel_amlogic_kernel-5.15",
         "android_kernel_amlogic_media-modules",
-        "android_kernel_khadas_kvim1s-build"
+        "android_kernel_amlogic_oppen-build",
+        "android_kernel_amlogic_realtek-drivers_8822cs"
     ],
     "kvim3": [
         "android_device_amlogic_common",
