@@ -498,6 +498,9 @@
         "android_device_shift_axolotl",
         "android_kernel_shift_sdm845"
     ],
+    "axon7": [
+        "android_device_zte_axon7"
+    ],
     "b0s": [
         "android_device_samsung_b0s",
         "android_device_samsung_s5e9925-common",
@@ -2274,6 +2277,9 @@
         "android_hardware_lge",
         "android_hardware_sony_timekeep",
         "android_kernel_lge_msm8996"
+    ],
+    "handheld": [
+        "android_device_lineage_handheld"
     ],
     "hannah": [
         "android_device_motorola_hannah",
