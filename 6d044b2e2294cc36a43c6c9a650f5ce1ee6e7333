@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98bac2d0_ca53b1e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32674
+      },
+      "writtenOn": "2026-12-25T17:21:41Z",
+      "side": 1,
+      "message": "hold for hardware/motorola merge",
+      "revId": "6d044b2e2294cc36a43c6c9a650f5ce1ee6e7333",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
