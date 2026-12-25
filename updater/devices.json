@@ -143,6 +143,7 @@
   {  "model": "dre", "oem": "OnePlus", "name": "Nord N200" },
   {  "model": "DRG", "oem": "Nokia", "name": "6.1 Plus" },
   {  "model": "dubai", "oem": "Motorola", "name": "edge 30" },
+  {  "model": "duchamp", "oem": "Xiaomi", "name": "Poco X6 Pro/Redmi K70E" },
   {  "model": "dumpling", "oem": "OnePlus", "name": "5T" },
   {  "model": "earth", "oem": "Xiaomi", "name": "Redmi 12C / Redmi 12C NFC / POCO C55" },
   {  "model": "ebba", "oem": "OnePlus", "name": "Nord CE 5G" },
