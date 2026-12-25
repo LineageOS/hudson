@@ -516,6 +516,7 @@
   {  "model": "rango", "oem": "Google", "name": "Pixel 10 Pro Fold" },
   {  "model": "raphael", "oem": "Xiaomi", "name": "Mi 9T Pro / Redmi K20 Pro" },
   {  "model": "raspite", "oem": "Amazon", "name": "Fire HD 8 / HD 8 Plus (12th Gen)" },
+  {  "model": "rav", "oem": "Motorola", "name": "moto g8" },
   {  "model": "raven", "oem": "Google", "name": "Pixel 6 Pro" },
   {  "model": "redfin", "oem": "Google", "name": "Pixel 5" },
   {  "model": "renoir", "oem": "Xiaomi", "name": "Mi 11 Lite 5G" },
