@@ -1468,6 +1468,9 @@
         "android_hardware_motorola",
         "android_kernel_motorola_sm7325"
     ],
+    "duchamp": [
+        "android_device_xiaomi_duchamp"
+    ],
     "dumpling": [
         "android_device_oneplus_dumpling",
         "android_device_oneplus_msm8998-common",
@@ -2277,9 +2280,6 @@
         "android_hardware_lge",
         "android_hardware_sony_timekeep",
         "android_kernel_lge_msm8996"
-    ],
-    "handheld": [
-        "android_device_lineage_handheld"
     ],
     "hannah": [
         "android_device_motorola_hannah",
