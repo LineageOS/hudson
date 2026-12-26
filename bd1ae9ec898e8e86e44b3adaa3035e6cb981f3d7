@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "160117f7_441f680e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39164
+      },
+      "writtenOn": "2026-12-26T23:50:37Z",
+      "side": 1,
+      "message": "Infinix",
+      "revId": "bd1ae9ec898e8e86e44b3adaa3035e6cb981f3d7",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
