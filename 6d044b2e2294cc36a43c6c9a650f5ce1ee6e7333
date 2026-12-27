@@ -16,6 +16,23 @@
       "message": "hold for hardware/motorola merge",
       "revId": "6d044b2e2294cc36a43c6c9a650f5ce1ee6e7333",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1de7ce8_bf98ea52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32674
+      },
+      "writtenOn": "2026-12-27T17:06:20Z",
+      "side": 1,
+      "message": "hardware/motorola is merged",
+      "revId": "6d044b2e2294cc36a43c6c9a650f5ce1ee6e7333",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
