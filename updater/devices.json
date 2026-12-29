@@ -519,6 +519,7 @@
   {  "model": "raven", "oem": "Google", "name": "Pixel 6 Pro" },
   {  "model": "redfin", "oem": "Google", "name": "Pixel 5" },
   {  "model": "renoir", "oem": "Xiaomi", "name": "Mi 11 Lite 5G" },
+  {  "model": "RGDDS", "oem": "Anbernic", "name": "RG DDS" },
   {  "model": "rhannah", "oem": "Motorola", "name": "moto e5 plus (XT1924-1/2/4/5)" },
   {  "model": "rhode", "oem": "Motorola", "name": "moto g52" },
   {  "model": "rhodep", "oem": "Motorola", "name": "moto g82 5G / moto g71s" },
