@@ -280,6 +280,7 @@
   {  "model": "ingot", "oem": "Solana", "name": "Saga" },
   {  "model": "instantnoodle", "oem": "OnePlus", "name": "8" },
   {  "model": "instantnoodlep", "oem": "OnePlus", "name": "8 Pro" },
+  {  "model": "ishtar", "oem": "Xiaomi", "name": "13 Ultra" },
   {  "model": "ivy", "oem": "Sony", "name": "Xperia Z3+" },
   {  "model": "j7elte", "oem": "Samsung", "name": "Galaxy J7 (2015)" },
   {  "model": "jactivelte", "oem": "Samsung", "name": "Galaxy S4 Active (GT-I9295)" },
