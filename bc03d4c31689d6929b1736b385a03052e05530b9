@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15a3d4da_432b2d14",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32674
+      },
+      "writtenOn": "2027-01-02T17:53:37Z",
+      "side": 1,
+      "message": "Wait for B2N and sdm660 changes to be merged",
+      "revId": "bc03d4c31689d6929b1736b385a03052e05530b9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
